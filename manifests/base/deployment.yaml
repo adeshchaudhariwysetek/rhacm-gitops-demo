@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: calculator
-          image: YOUR_REGISTRY/calculator:1.0.0
+          image: image: ghcr.io/adeshchaudhariwysetek/calculator:1.0.0
           ports:
             - name: http
               containerPort: 3000
